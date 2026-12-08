@@ -1,16 +1,16 @@
-## Hi there 👋
+# 你好，我是 Ekin 👋
 
-<!--
-**Ekin1of1/Ekin1of1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+正在探索 AI 助手和自动化，和我的 Muse 助手「涵涵」一起折腾各种小项目。
 
-Here are some ideas to get you started:
+## 正在做什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 给我的 AI 助手接上更多工具和服务
+- 把日常里重复的事情慢慢自动化
+
+## 最近在学
+
+- AI 智能体与自动化：给助手接工具、搭工作流，把重复的事交给它
+
+## 找到我
+
+- 就在这里：GitHub 上给我留言即可
